@@ -1,7 +1,7 @@
 /**
- * 🐛 Tech God Bug 2026 v2.5.0.5.7 — Express Web Server
+ * 🐛 Musu Bot v2.5.0.5.7 — Express Web Server
  * Provides: health check, pairing endpoint, QR endpoint, admin panel, dashboard.
- * By Dev-Ntando
+ * By Rishikesh
  */
 'use strict';
 
@@ -34,7 +34,7 @@ app.get('/pair', (req, res) => {
   const html = `<!DOCTYPE html>
 <html>
 <head>
-  <title>Tech God Bug 2026 - Pair Device</title>
+  <title>Musu Bot - Pair Device</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -68,7 +68,7 @@ app.get('/pair', (req, res) => {
 <body>
   <div class="card">
     <h1>🐛 Pair Device</h1>
-    <p class="subtitle">Connect your WhatsApp to Tech God Bug 2026</p>
+    <p class="subtitle">Connect your WhatsApp to Musu Bot</p>
 
     <div class="tabs">
       <button class="tab active" onclick="switchTab('code')">📱 Pairing Code</button>
@@ -77,7 +77,7 @@ app.get('/pair', (req, res) => {
 
     <!-- Pairing Code Section -->
     <div id="section-code" class="section active">
-      <input type="text" id="phone" placeholder="Phone number (e.g. 263786831091)" maxlength="15" />
+      <input type="text" id="phone" placeholder="Phone number (e.g. 380915548770)" maxlength="15" />
       <button id="btn-pair" onclick="requestPairCode()">Get Pairing Code</button>
       <div id="result-code"></div>
       <ul class="instructions">
@@ -91,7 +91,7 @@ app.get('/pair', (req, res) => {
 
     <!-- QR Code Section -->
     <div id="section-qr" class="section">
-      <input type="text" id="phone-qr" placeholder="Phone number (e.g. 263786831091)" maxlength="15" />
+      <input type="text" id="phone-qr" placeholder="Phone number (e.g. 380915548770)" maxlength="15" />
       <button id="btn-qr" onclick="requestQR()">Generate QR Code</button>
       <div id="result-qr"></div>
       <ul class="instructions">
@@ -263,7 +263,7 @@ app.get('/dashboard', (req, res) => {
   const html = `<!DOCTYPE html>
 <html>
 <head>
-  <title>Tech God Bug 2026 - Dashboard</title>
+  <title>Musu Bot - Dashboard</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -289,7 +289,7 @@ app.get('/dashboard', (req, res) => {
 </head>
 <body>
   <div class="header">
-    <h1>🐛 Tech God Bug 2026</h1>
+    <h1>🐛 Musu Bot</h1>
     <p>Multi-User WhatsApp Bot Dashboard</p>
   </div>
   <div class="stats">
@@ -304,7 +304,7 @@ app.get('/dashboard', (req, res) => {
   <div class="actions">
     <a href="/pair">🔗 Pair New Device</a>
   </div>
-  <div class="footer">Tech God Bug 2026 v${config.botVersion} · By Dev-Ntando</div>
+  <div class="footer">Musu Bot v${config.botVersion} · By Rishikesh</div>
 </body>
 </html>`;
   res.send(html);
